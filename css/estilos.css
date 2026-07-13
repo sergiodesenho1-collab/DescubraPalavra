@@ -1,0 +1,224 @@
+/*=====================================================
+  DESCUBRA A PALAVRA
+  estilos.css
+=====================================================*/
+
+/*==============================
+  Configuração geral
+==============================*/
+
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/*==============================
+  Cabeçalho
+==============================*/
+
+.topo {
+  background: rgba(0, 0, 0, 0.25);
+
+  color: white;
+
+  padding: 35px 0;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.topo h1 {
+  font-size: 45px;
+
+  font-weight: 700;
+}
+
+.topo p {
+  font-size: 18px;
+
+  opacity: 0.9;
+}
+
+/*==============================
+  Cards
+==============================*/
+
+.card {
+  border: none;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 20px;
+
+  font-size: 22px;
+
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 30px;
+}
+
+/*==============================
+  Inputs
+==============================*/
+
+.form-control {
+  border-radius: 15px;
+
+  padding: 12px;
+
+  border: 2px solid #ddd;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+
+  box-shadow: 0 0 10px rgba(102, 126, 234, 0.5);
+}
+
+/*==============================
+  Botões
+==============================*/
+
+.btn {
+  border-radius: 15px;
+
+  padding: 12px 25px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/*==============================
+  Tabela
+==============================*/
+
+.table {
+  border-radius: 15px;
+
+  overflow: hidden;
+}
+
+.table tbody tr {
+  transition: 0.3s;
+}
+
+.table tbody tr:hover {
+  background: #f1f5ff;
+}
+
+/*==============================
+  Palavra do jogo
+==============================*/
+
+#palavra {
+  letter-spacing: 15px;
+
+  font-weight: bold;
+
+  color: #667eea;
+
+  animation: aparecer 0.5s;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+
+    transform: scale(0.5);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+}
+
+/*==============================
+  Imagem jogador
+==============================*/
+
+#imagem {
+  border-radius: 20px;
+
+  padding: 10px;
+
+  background: white;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/*==============================
+  Chances
+==============================*/
+
+#chances {
+  font-size: 28px;
+}
+
+/*==============================
+  Mensagens
+==============================*/
+
+#mensagem {
+  font-weight: bold;
+
+  animation: pulse 1s;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/*==============================
+  Lista
+==============================*/
+
+#tabelaPalavras {
+  background: white;
+}
+
+/*==============================
+  Responsividade
+==============================*/
+
+@media (max-width: 768px) {
+  .topo h1 {
+    font-size: 30px;
+  }
+
+  #palavra {
+    font-size: 35px;
+
+    letter-spacing: 8px;
+  }
+
+  .btn {
+    width: 100%;
+
+    margin-top: 10px;
+  }
+}

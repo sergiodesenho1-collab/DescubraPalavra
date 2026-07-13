@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Lista de Palavras</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+
+  <body>
+    <header class="topo">
+      <div class="container text-center">
+        <h1>📚 Lista de Palavras</h1>
+
+        <p>Gerencie as palavras cadastradas</p>
+      </div>
+    </header>
+
+    <main class="container mt-5">
+      <div class="card shadow-lg">
+        <div class="card-header bg-warning text-dark">
+          <h3>
+            <i class="bi bi-list-ul"></i>
+
+            Palavras Cadastradas
+          </h3>
+        </div>
+
+        <div class="card-body">
+          <table class="table table-hover">
+            <thead class="table-primary">
+              <tr>
+                <th>#</th>
+
+                <th>Palavra</th>
+
+                <th>Dica</th>
+
+                <th>Ação</th>
+              </tr>
+            </thead>
+
+            <tbody id="tabelaPalavras"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="ex10_3.html" class="btn btn-primary btn-lg me-2">
+          <i class="bi bi-plus-circle"></i>
+
+          Cadastrar
+        </a>
+
+        <a href="ex10_3jogo.html" class="btn btn-danger btn-lg"> 🎮 Jogar </a>
+      </div>
+    </main>
+
+    <script src="js/ex10_3lista.js"></script>
+  </body>
+</html>
